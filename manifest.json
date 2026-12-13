@@ -1,5 +1,5 @@
 {
- "dataVersion": "1",
+ "dataVersion": "1.16",
  "files": [
   {
    "name": "Akitu_Chaldean.ttf",
@@ -34,8 +34,8 @@
    "url": "Psalms.jpg"
   },
   {
-   "name": "rab.db",
-   "url": "rab.db"
+   "name": "rab.db.enc",
+   "url": "rab.db.enc"
   },
   {
    "name": "Sheem.pdf",
