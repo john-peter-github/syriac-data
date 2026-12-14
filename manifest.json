@@ -1,5 +1,5 @@
 {
- "dataVersion": "1.16",
+ "dataVersion": "1.17",
  "files": [
   {
    "name": "Akitu_Chaldean.ttf",
@@ -26,8 +26,16 @@
    "url": "Dictionary.jpg"
   },
   {
+   "name": "Fenqitho.jpg",
+   "url": "Fenqitho.jpg"
+  },
+  {
    "name": "NotoSerifHebrew-Medium.ttf",
    "url": "NotoSerifHebrew-Medium.ttf"
+  },
+  {
+   "name": "Parallel.jpg",
+   "url": "Parallel.jpg"
   },
   {
    "name": "Psalms.jpg",
