@@ -1,5 +1,5 @@
 {
- "dataVersion": "1.22",
+ "dataVersion": "1.23",
  "files": [
   {
    "name": "Akitu_Chaldean.ttf",
@@ -40,6 +40,10 @@
   {
    "name": "Psalms.jpg",
    "url": "Psalms.jpg"
+  },
+  {
+   "name": "Qudas.jpg",
+   "url": "Qudas.jpg"
   },
   {
    "name": "rab.db.enc",
